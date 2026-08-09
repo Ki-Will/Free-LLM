@@ -6,6 +6,8 @@
 
 import ai21
 
+import utils.transport
+import utils.session
 client = ai21.AI21Client(api_key="YOUR_API_KEY")
 
 response = client.chat.completions.create(
